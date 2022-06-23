@@ -1,7 +1,7 @@
 
 ## Installation and Usage
 
-Before installing OpenMiko, we suggest you carefully read the [FAQ](/doc/faq.md).
+Before installing OpenMiko, we suggest you carefully read the [FAQ](openmiko/openmiko/doc/faq.md).
 
 Download the specific version of the firmware you wish to install. The releases can be found on the right hand side in Github under the label "Releases".
 
