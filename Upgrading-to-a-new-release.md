@@ -1,13 +1,11 @@
 ## Check current running version
 
 Check the current version when connected via SSH:
-
 `cat /etc/VERSION`
 
 The output will be a CRC hash. Check it against [the values in the releases page.](https://github.com/openmiko/openmiko/tags). 
 
 Example:
-
 `# cat /etc/VERSION 
 24ca9d2
 `
