@@ -1,3 +1,5 @@
+## Check current running version
+
 Check the current version when connected via SSH:
 `cat /etc/VERSION`
 The output will be a CRC hash. Check it against [the values in the releases page.](https://github.com/openmiko/openmiko/tags). 
@@ -8,7 +10,8 @@ Example:
 `
 24ca9d2 is the hash for version 0.40.
 
-Upgrade to another version by downloading the upgrade script, adding execute permissions to the script, and running the script.
+## Upgrade to another release
+Upgrade to another release by downloading the upgrade script, adding execute permissions to the script, and running the script.
 
 Download the script:
 `curl https://raw.githubusercontent.com/openmiko/openmiko/master/overlay_minimal/usr/bin/upgrade_openmiko.sh > upgrade_openmiko.sh`
