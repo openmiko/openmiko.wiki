@@ -6,12 +6,14 @@ If you can't seem to get up and running here are some things to check:
 - Inside wpa_supplicant.conf the `psk` and `ssid` settings need to have double quotes around the string. For example `psk="password_keep_double_quotes"`
 - Make sure the file does not have a `.txt` extension. The file should show up as `wpa_supplicant.conf`. `Not wpa_supplicant.conf.txt`
 - The `config/overlay/etc` directory is *cAsE sEnsItiVe*. Make sure it is all lowercase.
+- WyzeCam Pan and Dafang cameras require a different Wi-Fi module loaded within `openmiko.conf`. See instructions [here](https://github.com/openmiko/openmiko/wiki/Setting-up-the-wifi#wi-fi-module-change-to-get-wyzecam-pan-and-dafang-working).
 - The MAC address does change when flashing from the one on the sticker. Check your router to see the new DHCP address.
 - There are some reports that assigning a static IP / DHCP reservation does help the WyzeCam connect to the network
 - Logs should appear on the sdcard if the system is properly booting
 - Some WyzeCams have a buggy bootloader from the factory and won't flash anything. The only way around this is to flash a new bootloader.
 - If you flashed the custom HD Dafang bootloader you will need to revert to the original one. A copy of the old WyzeCam V2 original bootloader is here: https://github.com/openmiko/openmiko/blob/master/stock_firmware/wyzecam_v2/wyzecam_v2_stock_bootloader.bin
 - Join the Slack and ask a question for more help
+
 
 
 ## Issues and support
