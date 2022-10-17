@@ -20,6 +20,6 @@ Per above, you should have already created the `/config/overlay/etc` directory w
 
 ***
 
-*This method can also be used to overwrite other files. For example:
+*This process of editing overlays can also be used to overwrite other files. For example:
 - `/etc/passwd` and `/etc/shadow` can be overwritten to make sure password changes are persistent
 - `/config/overlay/etc/dropbear/dropbear_ecdsa_host_key` can be used to have a persistent SSH signature
